@@ -4,6 +4,7 @@ Weekly commit digests for [`vllm-project/vllm`](https://github.com/vllm-project/
 
 | Period | Commits | Top Area | Areas Changed |
 |--------|:-------:|----------|---------------|
+| [2026-12-08 → 2026-12-15](./vllm-project_vllm_2026-12-08_to_2026-12-15.md) | 567 | ROCm / AMD (102) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 | [2026-11-02 → 2026-11-09](./vllm-project_vllm_2026-11-02_to_2026-11-09.md) | 675 | ROCm / AMD (148) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 | [2026-10-26 → 2026-11-02](./vllm-project_vllm_2026-10-26_to_2026-11-02.md) | 590 | ROCm / AMD (136) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 | [2026-10-19 → 2026-10-26](./vllm-project_vllm_2026-10-19_to_2026-10-26.md) | 523 | ROCm / AMD (106) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
@@ -15,7 +16,6 @@ Weekly commit digests for [`vllm-project/vllm`](https://github.com/vllm-project/
 | [2026-09-07 → 2026-09-14](./vllm-project_vllm_2026-09-07_to_2026-09-14.md) | 389 | ROCm / AMD (76) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 | [2026-08-31 → 2026-09-07](./vllm-project_vllm_2026-08-31_to_2026-09-07.md) | 370 | ROCm / AMD (53) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 | [2026-08-24 → 2026-08-31](./vllm-project_vllm_2026-08-24_to_2026-08-31.md) | 300 | Attention (38) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
-| [2026-08-17 → 2026-08-24](./vllm-project_vllm_2026-08-17_to_2026-08-24.md) | 308 | ROCm / AMD (61) | Attention, CI / Build, Compilation / CUDA Graph, Disaggregation / PD |
 
 ---
-_Last updated: 2026-11-09 18:47 UTC_
+_Last updated: 2026-12-15 04:59 UTC_
